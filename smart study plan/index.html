@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Smart Study Planner</h1>
+    <p>Using Greedy and Backtracking Algorithms</p>
+
+    <div class="form-box">
+      <input type="text" id="taskName" placeholder="Task Name">
+      <input type="number" id="taskTime" placeholder="Time Needed (hours)">
+      <select id="taskPriority">
+        <option value="3">High Priority</option>
+        <option value="2">Medium Priority</option>
+        <option value="1">Low Priority</option>
+      </select>
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <h3>Total Available Time</h3>
+    <input type="number" id="availableTime" placeholder="Enter available hours">
+
+    <button class="generate" onclick="generateSchedule()">Generate Schedule</button>
+
+    <h2>Task List</h2>
+    <ul id="taskList"></ul>
+
+    <h2>Best Schedule Output</h2>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
